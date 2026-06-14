@@ -1,150 +1,95 @@
-\# Sales Performance Analysis Dashboard
+# Sales Performance Analysis Dashboard
 
-
-
-\## Project Overview
+## Project Overview
 
 This project analyzes Superstore sales data to identify sales trends, profit performance, customer behavior, and product performance.
 
-
-
 The complete data analysis workflow includes data cleaning, SQL analysis, data transformation, DAX calculations, and interactive dashboard creation.
 
+## Tools Used
 
+- Excel - Data cleaning
+- MySQL - Data storage and analysis
+- Power Query - Data transformation
+- Power BI - Dashboard development
+- DAX - KPI calculations
 
-\## Tools Used
-
-\- Excel - Data cleaning
-
-\- MySQL - Data storage and analysis
-
-\- Power Query - Data transformation
-
-\- Power BI - Dashboard development
-
-\- DAX - KPI calculations
-
-
-
-\## Dataset
+## Dataset
 
 Dataset: Superstore Sales Dataset
 
-
-
 The dataset contains information about:
 
-\- Orders
+- Orders
+- Customers
+- Products
+- Sales
+- Profit
+- Regions
 
-\- Customers
+## Workflow
 
-\- Products
+### 1. Data Cleaning
 
-\- Sales
+- Checked missing values
+- Removed duplicate records
+- Fixed data types
 
-\- Profit
+### 2. SQL Analysis
 
-\- Regions
+Performed business analysis using MySQL:
 
+- Calculated total revenue and profit
+- Analyzed sales by product categories
+- Compared regional profitability
+- Identified top-performing products
+- Used aggregation, grouping, and sorting queries
 
+### 3. Power BI Dashboard
 
-\## Workflow
+Created an interactive dashboard containing:
 
+### KPIs
 
+- Total Sales
+- Total Profit
+- Total Orders
+- Total Customers
+- Profit Margin %
 
-1\. Data Cleaning
+### DAX Measures Created
 
-\- Checked missing values
+- Total Sales using SUM()
+- Total Profit using SUM()
+- Total Orders using DISTINCTCOUNT()
+- Total Customers using DISTINCTCOUNT()
+- Profit Margin using DIVIDE()
 
-\- Removed duplicate records
+### Visual Analysis
 
-\- Fixed data types
+- Monthly Sales Trend
+- Sales by Category
+- Profit by Region
+- Top 10 Products by Sales
 
+## Dashboard Preview
 
+![Dashboard](Images/dashboard_preview.png)
 
-2\. SQL Analysis
+## Key Insights
 
-Performed analysis using MySQL queries including:
+- Technology category generated the highest sales compared to Furniture and Office Supplies.
+- West region contributed the highest profit among all regions.
+- Sales performance varied monthly, showing peak sales periods.
+- Identified the top 10 products contributing the most revenue.
+- Overall profit margin achieved was approximately 12%.
 
-\- Total sales analysis
+## Skills Demonstrated
 
-\- Profit analysis
-
-\- Category performance
-
-\- Regional performance
-
-\- Top selling products
-
-
-
-3\. Power BI Dashboard
-
-
-
-Created interactive dashboard containing:
-
-
-
-\### KPIs
-
-\- Total Sales
-
-\- Total Profit
-
-\- Total Orders
-
-\- Total Customers
-
-\- Profit Margin %
-
-
-
-\### Visual Analysis
-
-\- Monthly Sales Trend
-
-\- Sales by Category
-
-\- Profit by Region
-
-\- Top 10 Products by Sales
-
-
-
-\## Dashboard Preview
-
-
-
-!\[Dashboard](Images/dashboard\_preview.png)
-
-
-
-\## Key Insights
-
-\- Identified high-performing product categories
-
-\- Analyzed regional profit contribution
-
-\- Tracked monthly sales performance
-
-\- Found top revenue-generating products
-
-
-
-\## Skills Demonstrated
-
-\- Data Cleaning
-
-\- SQL Query Writing
-
-\- Data Analysis
-
-\- ETL Process
-
-\- DAX Measures
-
-\- Data Visualization
-
-\- Business Intelligence Reporting
-
+- Data Cleaning
+- SQL Query Writing
+- Data Analysis
+- ETL Process
+- DAX Measures
+- Data Visualization
+- Business Intelligence Reporting
